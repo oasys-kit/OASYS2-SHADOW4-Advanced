@@ -555,11 +555,13 @@ class HybridScreen(AutomaticElement, TriggerToolsDecorator, HybridListener):
                         self.plot_histo(beam[0], progress[1], var, plot_canvas_index=start_index + 2, title=ax, xtitle=r'' + ax + ' [$\\mu$m]', ytitle=r'Number of Rays', xum=("X [" + u"\u03BC" + "m]"))
                         self.plot_histo(beam[1], progress[3], var, plot_canvas_index=start_index + 3, title=ax, xtitle=r'' + ax + ' [$\\mu$m]', ytitle=r'Number of Rays', xum=("X [" + u"\u03BC" + "m]"))
                 elif self.propagation_type == HybridPropagationType.FAR_FIELD:
-                    self.plot_histo_hybrid(progress[1], divergence, start_index + 0, title=u"\u2206" + ax + "p", xtitle=r'$\Delta$' + ax + 'p [$\\mu$rad]', ytitle=r'Arbitrary Units', var=4)
+                    if not divergence is None: self.plot_histo_hybrid(progress[1], divergence, start_index + 0,     title=u"\u2206" + ax + "p", xtitle=r'$\Delta$' + ax + 'p [$\\mu$rad]', ytitle='Arbitrary Units', var=4)
+                    else:                      self.plot_emtpy(progress[1], start_index + 0, why="no-available")
                     if plot_shadow:
                         self.plot_histo(beam, progress[3], var, plot_canvas_index=start_index + 1, title=ax, xtitle=r'' + ax + ' [$\\mu$m]', ytitle=r'Number of Rays', xum=("X [" + u"\u03BC" + "m]"))
                 elif self.propagation_type == HybridPropagationType.NEAR_FIELD:
-                    self.plot_histo_hybrid(progress[1], position, start_index + 0, title=u"\u2206" + ax, xtitle=r'$\Delta$' + ax + ' [$\\mu$m]', ytitle=r'Arbitrary Units', var=1)
+                    if not position is None:   self.plot_histo_hybrid(progress[1], position,   start_index + 0, title=u"\u2206" + ax, xtitle=r'$\Delta$' + ax + ' [$\\mu$m]', ytitle='Arbitrary Units', var=1)
+                    else:                      self.plot_emtpy(progress[1], start_index + 0, why="no-available")
                     if plot_shadow:
                         self.plot_histo(beam, progress[3], var, plot_canvas_index=start_index + 1, title=ax, xtitle=r'' + ax + ' [$\\mu$m]', ytitle=r'Number of Rays', xum=("X [" + u"\u03BC" + "m]"))
             else:
@@ -592,7 +594,7 @@ class HybridScreen(AutomaticElement, TriggerToolsDecorator, HybridListener):
                     self.plot_emtpy(96, 1, why="no-result")
         elif self.diffraction_plane == HybridDiffractionPlane.BOTH_2X1D:
             plot_direction("S", do_plot_sagittal,   progress=[82, 82, 84, 84], plot_shadow=False)
-            plot_direction("T", do_plot_tangential, progress=[86, 88, 94, 98], start_index=2 if self.propagation_type == HybridPropagationType.BOTH else 1, plot_shadow=False)
+            plot_direction("T", do_plot_tangential, progress=[86, 88, 94, 98], start_index=1 if self.propagation_type == HybridPropagationType.BOTH else 1, plot_shadow=False)
 
             if self.propagation_type == HybridPropagationType.BOTH:
                 self.plot_xy(beam[0], 94, 1, 3, plot_canvas_index=4 if self.propagation_type == HybridPropagationType.BOTH else 2,

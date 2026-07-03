@@ -53,7 +53,7 @@ import os
 from setuptools import find_packages, setup
 
 NAME = 'OASYS2-SHADOW4-Advanced'
-VERSION = '0.0.28'
+VERSION = '0.0.29'
 ISRELEASED = False
 
 DESCRIPTION = 'oasys2-shadow4-advanced: Oasys 2 widgets for shadow4 - advanced tools'
@@ -83,9 +83,9 @@ CLASSIFIERS = [
 
 
 INSTALL_REQUIRES = (
-                    'oasys2>=0.0.48',
-                    'shadow4-advanced>=0.0.27',
-                    'oasys2-shadow4>=0.0.42',
+                    'oasys2>=0.0.51',
+                    'shadow4-advanced>=0.0.29',
+                    'oasys2-shadow4>=0.0.45',
                     )
 
 PACKAGES = find_packages(exclude=('*.tests', '*.tests.*', 'tests.*', 'tests'))
