@@ -52,7 +52,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "OASYS2-SHADOW4-Advanced"
-version = "0.0.31"
+version = "0.0.32"
 description = "oasys2-shadow4-advanced: Oasys 2 widgets for shadow4 - advanced tools"
 readme = "README.md"
 license = "MIT"
@@ -110,7 +110,4 @@ namespaces = false
 
 [tool.setuptools.package-data]
 "orangecontrib.shadow4_advanced.widgets.tools" = ["icons/*.png", "icons/*.jpg"]
-# TODO: the oasys2.tutorials entry point registers
-# orangecontrib.shadow4_advanced.tutorials, but there is no package-data rule
-# shipping its *.ows workflows. Same gap as OASYS2-SHADOW4 -- see chat notes.
-# "orangecontrib.shadow4_advanced.tutorials" = ["*.ows"]
+"orangecontrib.shadow4_advanced.tutorials" = ["*.ows"]
