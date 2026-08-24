@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheme version="2.0" title="Bendable Mirrors Example" description="" working_directory="/Users/lrebuffi/Oasys2">
+<scheme version="2.0" title="SHADOW4 Advanced: Bendable Mirrors" description="" working_directory="/Users/lrebuffi/Oasys2">
 	<nodes>
 		<node id="0" name="Undulator Light Source" qualified_name="orangecontrib.syned.widgets.light_sources.ow_undulator_light_source.OWUndulatorLightSource" project_name="OASYS2-SYNED" version="" title="Undulator Light Source" position="(56.0, 398.0)" />
 		<node id="1" name="Undulator Gaussian" qualified_name="orangecontrib.shadow4.widgets.sources.ow_undulator_gaussian.OWUndulatorGaussian" project_name="OASYS2-SHADOW4" version="" title="Undulator Gaussian" position="(135.0, 267.0)" />

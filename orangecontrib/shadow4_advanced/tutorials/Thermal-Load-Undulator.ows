@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheme version="2.0" title="Thermal Load Example" description="" working_directory="/Users/lrebuffi/Oasys2">
+<scheme version="2.0" title="SHADOW4 Advanced: Thermal Load Loop" description="" working_directory="/Users/lrebuffi/Oasys2">
 	<nodes>
 		<node id="0" name="Shadow4/SRW Undulator" qualified_name="orangecontrib.shadow4_advanced.widgets.tools.ow_hybrid_undulator.HybridUndulator" project_name="OASYS2-SHADOW4-Advanced" version="" title="Shadow4/SRW Undulator" position="(228.0, 117.0)" />
 		<node id="1" name="Footprint Reader" qualified_name="orangecontrib.shadow4_advanced.widgets.tools.ow_footprint_file_reader.FootprintFileReader" project_name="OASYS2-SHADOW4-Advanced" version="" title="Footprint Reader" position="(758.0, 34.0)" />

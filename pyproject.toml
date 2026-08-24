@@ -52,7 +52,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "OASYS2-SHADOW4-Advanced"
-version = "0.0.32"
+version = "0.0.33"
 description = "oasys2-shadow4-advanced: Oasys 2 widgets for shadow4 - advanced tools"
 readme = "README.md"
 license = "MIT"
